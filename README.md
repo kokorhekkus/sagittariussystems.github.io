@@ -64,4 +64,4 @@ a revised effective date.
 
 If you have any questions about this privacy policy, contact:
 
-**originaltruelove@gmail.com**
+**hereiamsupport@gmail.com**
